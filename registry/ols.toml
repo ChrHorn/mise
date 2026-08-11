@@ -1,0 +1,10 @@
+description = "Language server for Odin"
+version_order = "source"
+test = { cmd = "ols version", expected = "{{version}}" }
+
+[[backends]]
+full = "github:DanielGavin/ols"
+
+[backends.options]
+rename_exe = { "ols-*" = "ols", "odinfmt-*" = "odinfmt" }
+
